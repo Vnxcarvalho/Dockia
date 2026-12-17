@@ -4,11 +4,11 @@ Barra para Windows 11 que substitui a barra de tarefas nativa: apps abertos e fi
 widgets do sistema, prévia das janelas e muitas opções de aparência.
 
 <p align="center">
-  <a href="https://github.com/Vnxcarvalho/Dockia-releases/releases/latest">
+  <a href="https://github.com/Vnxcarvalho/Dockia/releases/latest">
     <img src="dockia.png" width="128" alt="Baixar o Dockia" />
   </a>
   <br />
-  <a href="https://github.com/Vnxcarvalho/Dockia-releases/releases/latest"><b>⬇ Baixar a versão mais recente</b></a>
+  <a href="https://github.com/Vnxcarvalho/Dockia/releases/latest"><b>⬇ Baixar a versão mais recente</b></a>
 </p>
 
 Na página da versão, em *Assets*, baixe **`Dockia_<versão>_x64-setup.exe`**. Ele instala

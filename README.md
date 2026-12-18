@@ -22,30 +22,16 @@
 <table>
   <tr>
     <td width="33%" valign="top">
-      <h3>Tudo à mão</h3>
-      Apps abertos e fixados juntos, com prévia das janelas ao passar o mouse.
-    </td>
-    <td width="33%" valign="top">
       <h3>Do seu jeito</h3>
       Cores, fundos, fontes e presets prontos para trocar o visual em um clique.
     </td>
-    <td width="33%" valign="top">
-      <h3>Em qualquer PC</h3>
-      Salve sua configuração na conta Dockia e use a mesma em outro computador.
-    </td>
-  </tr>
-  <tr>
     <td width="33%" valign="top">
       <h3>60 widgets</h3>
       Relógios, mídia, bateria, CPU, rede e muito mais direto na barra, sem abrir outra janela.
     </td>
     <td width="33%" valign="top">
-      <h3>Checklist PR</h3>
-      Avisos dos itens que você precisa revisar, com lembrete no intervalo que você escolher.
-    </td>
-    <td width="33%" valign="top">
-      <h3>Sempre atualizado</h3>
-      A própria barra avisa quando sai uma versão nova e instala a atualização na hora.
+      <h3>Em qualquer PC</h3>
+      Salve sua configuração na conta Dockia e use a mesma em outro computador.
     </td>
   </tr>
 </table>
